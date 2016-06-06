@@ -1,4 +1,13 @@
-Assuming this is a newly created instance.
+We are going to deploy a node.js application using nginx as a reverse web server proxy. I assume this is a newly created instance with no prior configurations. This tutorial is also backend server agnostic; you can use express or what ever server tool is out there for your node.js application.
 
 ### Add non-root user to sudoers
 `$ sudo adduser <USERNAME> sudo`
+
+### Install nginx
+`$ sudo yum install nginx`
+
+### Configure nginx to start on reboot
+`$ sudo chkconfig --level 345 nginx on`
+
+### Install NVM for node and npm
+`$ sudo wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.1/install.sh | sudo bash`
