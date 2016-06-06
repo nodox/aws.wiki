@@ -9,6 +9,12 @@ We are going to deploy a node.js application using nginx as a reverse web server
 ### Configure nginx to start on reboot
 `$ sudo chkconfig --level 345 nginx on`
 
+### Edit nginx for port forwarding
+`$ vim /etc/nginx/nginx.conf`
+  ```
+
+```
+
 ### Install NVM for node and npm
 `$ sudo wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.1/install.sh | sudo bash`
 * [Check here for details](https://github.com/creationix/nvm)
