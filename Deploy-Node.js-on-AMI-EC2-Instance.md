@@ -14,8 +14,8 @@ We are going to deploy a node.js application using nginx as a reverse web server
 ```
 server {
         listen       80;
-        #server_name  localhost;
-        server_name  your-ip-address;
+        server_name  localhost;
+        #server_name  your-ip-address;
         root         /usr/share/nginx/html;
 
         #charset koi8-r;
