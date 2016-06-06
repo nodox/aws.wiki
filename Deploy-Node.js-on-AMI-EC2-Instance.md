@@ -42,6 +42,9 @@ server {
 * For this we are forwarding to port `8080` as `localhost`
 * This part might look different for you but the location section should have these proxy settings. Nginx should be configured to listen to server 80 by default
 
+### Restart nginx
+`$ sudo service nginx restart`
+
 ### Install NVM for node and npm
 `$ sudo wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.1/install.sh | sudo bash`
 * [Check here for details](https://github.com/creationix/nvm)
@@ -53,3 +56,17 @@ server {
 ### Install npm
 * might be installed with current version of node via nvm
 
+### Install pm2 to daemonize your application and run it in the background
+`$ npm install -g pm2 --unsafe-perm`
+
+### Add node project to ec2 instance
+* either create a simple server to ftp your project to the instance
+* make node server listen on port 8080, thats where we are forwarding requests to
+
+### Start your application with node or pm2
+`$ pm2 start server.js`
+* don't forget to run `npm install` at the root of your project folder
+
+
+### Enter your ip address in browser
+* add aws ip address to browser
