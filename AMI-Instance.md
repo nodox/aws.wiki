@@ -2,5 +2,9 @@
 `$ sudo adduser <USERNAME> sudo`
 
 
-## Install nginx
+* nginx
+  ```sh
+  $ sudo yum install nginx
+  $ sudo chkconfig --level 345 nginx on
+  ```
 
