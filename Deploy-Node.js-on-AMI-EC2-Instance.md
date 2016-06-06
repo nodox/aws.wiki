@@ -11,8 +11,24 @@ We are going to deploy a node.js application using nginx as a reverse web server
 
 ### Edit nginx for port forwarding
 `$ vim /etc/nginx/nginx.conf`
-  ```
+```
+server {
+        listen       80;
+        #server_name  localhost;
+        server_name  your-ip-address;
+        root         /usr/share/nginx/html;
 
+        #charset koi8-r;
+
+        #access_log  /var/log/nginx/host.access.log  main;
+
+        location / {
+		proxy_pass http://localhost:8080;
+		proxy_http_version 1.1;
+		proxy_set_header Upgrade $http_upgrade;
+		proxy_set_header Connection 'upgrade';
+		proxy_cache_bypass $http_upgrade;
+        }
 ```
 
 ### Install NVM for node and npm
