@@ -1,5 +1,14 @@
 We are going to deploy a node.js application using nginx as a reverse web server proxy. I assume this is a newly created instance with no prior configurations. This tutorial is also backend server agnostic; you can use express or what ever server tool is out there for your node.js application.
 
+### Create new AMI ec2 instance
+* Do this in your aws console
+
+### Open instance to outside traffic
+* add a rule to your security group for `HTTTP` and the default port should be 80. Save the new rule.
+
+### SSH into instance
+* follow the connect to instance guide on the aws console
+
 ### Add non-root user to sudoers
 `$ sudo adduser <USERNAME> sudo`
 
