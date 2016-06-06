@@ -31,6 +31,7 @@ server {
         }
 ```
 * For this we are forwarding to port `8080` as `localhost`
+* This part might look different for you but the location section should have these proxy settings. Nginx should be configured to listen to server 80 by default
 
 ### Install NVM for node and npm
 `$ sudo wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.1/install.sh | sudo bash`
