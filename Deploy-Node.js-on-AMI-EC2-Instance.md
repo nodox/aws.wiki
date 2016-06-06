@@ -11,3 +11,12 @@ We are going to deploy a node.js application using nginx as a reverse web server
 
 ### Install NVM for node and npm
 `$ sudo wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.1/install.sh | sudo bash`
+* (Check here for details)[https://github.com/creationix/nvm]
+
+### Install node v5.9
+`$ sudo nvm install 5.9`
+
+
+### Install npm
+* might be installed with current version of node via nvm
+
