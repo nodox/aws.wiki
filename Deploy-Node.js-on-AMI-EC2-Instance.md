@@ -70,3 +70,7 @@ server {
 
 ### Enter your ip address in browser
 * add aws ip address to browser
+
+
+# Made possible by this reference
+[Tutorial to deploy node on nginx to aws](http://thomasmullaly.com/2014/11/02/node-dot-js-and-nginx-on-an-amazon-linux-ec2-instance/)
