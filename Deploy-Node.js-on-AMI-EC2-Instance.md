@@ -10,7 +10,7 @@ We are going to deploy a node.js application using nginx as a reverse web server
 `$ sudo chkconfig --level 345 nginx on`
 
 ### Edit nginx for port forwarding
-`$ vim /etc/nginx/nginx.conf`
+`$ sudo vim /etc/nginx/nginx.conf`
 ```
 server {
         listen       80;
