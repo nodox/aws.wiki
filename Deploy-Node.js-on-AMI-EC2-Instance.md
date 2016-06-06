@@ -30,6 +30,7 @@ server {
 		proxy_cache_bypass $http_upgrade;
         }
 ```
+* For this we are forwarding to port `8080` as `localhost`
 
 ### Install NVM for node and npm
 `$ sudo wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.31.1/install.sh | sudo bash`
